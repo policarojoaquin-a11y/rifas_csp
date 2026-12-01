@@ -46,17 +46,16 @@ import {
 import { Raffle, Seller, Ticket, TicketStatus } from '../types';
 
 const RAFFLE_PRIZES = [
-  'Aire Acondicionado Split Frío/Calor',
-  'Cava Philco 28 Botellas',
+  'TV Hisense 50"',
+  'Microondas Samsung',
   'Parlante Smartlife',
   'Parlante House of Marley',
-  'Cama Elástica',
+  'Termo K2 Outdoor',
   'Aspiradora Daihatsu D-AS 400',
-  'Freidora de Aire Midea 11 Lts',
-  'Monopatín Eléctrico Daihatsu',
+  'Freidora de Aire Daihatsu',
+  'Monopatín Eléctrico Protrack',
   'Espumador de Leche Daihatsu',
-  'Tacho de Basura Automático',
-  'Monitor Gamer'
+  'Tacho de Basura Automático'
 ];
 
 // Zod Validation Schema
